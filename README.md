@@ -1,16 +1,51 @@
-# React + Vite
+# Web Development Project 1 - *CCNY Tech Community Board*
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Submitted by: **Mim Dey**
 
-Currently, two official plugins are available:
+This web app: **A pastel-themed React web application that showcases tech events and resources for CCNY students, including internship tools, documentation, study groups, and career preparation resources. The app uses reusable React components and a responsive grid layout to display information in a clean, organized format.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Time spent: **4** hours spent in total
 
-## React Compiler
+## Required Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The following **required** functionality is completed:
 
-## Expanding the ESLint configuration
+- [x] **The app has a cohesive, unique theme for events or resources relevant to a specific community**
+  - [x] Header/title describing the theme is displayed
+- [x] **At least 10 unique events or resources are displayed in a responsive card format**
+  - [x] There are at least 10 cards displayed 
+  - [x] The cards are displayed in an organized grid format
+  - [x] Each card includes information about the event or resource
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+The following **optional** features are implemented:
+
+- [x] Buttons or links to related resources are on each card component
+  - [x] All cards have buttons or links in addition to text
+- [x] The site is responsive for both desktop and mobile formats
+  - [x] Web app is shown in a mobile format
+  - [x] **Video Walkthrough Special Instructions**: Chrome Developer Tools' "Toggle Device" button was used to demonstrate responsiveness in both desktop and mobile formats.
+
+
+The following **additional** features are implemented:
+
+* [x] Hero banner image at the top of the page
+* [x] Custom pastel color theme
+* [x] Card hover effects and shadows
+* [x] Responsive CSS Grid layout
+* [x] Clean UI styling with consistent spacing and typography
+
+## Video Walkthrough
+
+![Video Walkthrough](community-board- - 2 March 2026 - Watch Video) 
+
+## Notes
+
+One challenge encountered was organizing the layout so that the cards remained evenly spaced and centered while maintaining responsiveness across different screen sizes. Adjusting CSS Grid properties and refining spacing helped create a consistent and polished design.
+
+## License
+
+    Copyright 2026 Mim Dey
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
