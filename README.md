@@ -37,7 +37,14 @@ The following **additional** features are implemented:
 
 ## Video Walkthrough
 
-![Video Walkthrough](community-board- - 2 March 2026 - Watch Video) 
+![Video Walkthrough](<div>
+    <a href="https://www.loom.com/share/62c5168208bb4dd9b95377659a288220">
+      <p>community-board- - 2 March 2026 - Watch Video</p>
+    </a>
+    <a href="https://www.loom.com/share/62c5168208bb4dd9b95377659a288220">
+      <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/62c5168208bb4dd9b95377659a288220-d5b614c16c56a03c-full-play.gif#t=0.1">
+    </a>
+  </div>) 
 
 ## Notes
 
